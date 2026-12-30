@@ -15,7 +15,7 @@ try:
         "What is the name of Prime Minister of India?"
     )
 
-    print(result.content)
+    print(result.content) 
 
 except RateLimitError as e:
     print("API quota or credits exhausted:", e)

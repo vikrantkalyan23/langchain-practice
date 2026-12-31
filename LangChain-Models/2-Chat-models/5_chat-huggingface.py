@@ -1,9 +1,9 @@
-from langchain_huggingface import ChatHuggingFace, HuggingFaceEndpoint
 from dotenv import load_dotenv
+from langchain_huggingface import ChatHuggingFace, HuggingFaceEndpoint
 
 load_dotenv()
 
-llm = HuggingFaceEndpoint(model="meta-llama/Llama-3.2-3B-Instruct",task="text-generation")
+llm = HuggingFaceEndpoint(model="meta-llama/Llama-3.2-3B-Instruct", task="text-generation")
 
 model = ChatHuggingFace(llm=llm)
 

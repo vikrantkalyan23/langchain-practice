@@ -3,12 +3,12 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-llm = HuggingFacePipeline.from_model_id(model_id="shitshow123/tinylamma-20000", task="text-generation")
+llm = HuggingFacePipeline.from_model_id(model_id="Qwen/Qwen3-0.6B", task="text-generation")
 
 model = ChatHuggingFace(llm=llm)
 
 try:
-    result = model.invoke("What is the capital of America?")
+    result = model.invoke("What is the capital of India?")
     print(result.content)
 except Exception as e:
     print("Error : ",e)
